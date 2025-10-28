@@ -1,0 +1,89 @@
+/* NOTE: General styles like .auth-card, .btn-primary, and font families 
+   are defined in App.css */
+
+.auth-page {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start; /* Start a bit higher than center */
+  padding: 5rem 1rem;
+  min-height: calc(100vh - 120px); /* Account for header/footer height */
+  position: relative;
+  overflow: hidden;
+}
+
+.auth-card {
+  max-width: 400px;
+  width: 100%;
+  padding: 2.5rem;
+  position: relative;
+  z-index: 10;
+}
+.auth-card h2 {
+  text-align: center;
+  color: var(--primary-color);
+  margin-bottom: 2rem;
+}
+.auth-footer {
+  text-align: center;
+  margin-top: 1.5rem;
+  font-size: 0.95rem;
+}
+.test-creds {
+  text-align: center;
+  margin-top: 1rem;
+  font-size: 0.85rem;
+  color: #777;
+  padding: 0.5rem;
+  background-color: #f0f4ff;
+  border-radius: 4px;
+}
+
+/* Form Styling */
+.form-group {
+  margin-bottom: 1.5rem;
+}
+.form-group label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  color: var(--text-dark);
+}
+.auth-form input {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+.auth-form input:focus {
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 3px rgba(63, 81, 181, 0.1);
+  outline: none;
+}
+.error-message {
+  color: var(--danger-color);
+  margin-top: 1rem;
+  font-size: 0.9rem;
+  text-align: center;
+}
+
+/* Decorative Circle (Specific to Auth page) */
+.auth-circle {
+  width: 400px;
+  height: 400px;
+  top: 50%;
+  right: -100px;
+  background: rgba(63, 81, 181, 0.05); /* Lighter version of primary color */
+  transform: translateY(-50%);
+  filter: blur(10px);
+}
+
+/* Responsive adjustments */
+@media (max-width: 600px) {
+  .auth-page {
+    padding: 3rem 0.5rem;
+  }
+  .auth-card {
+    padding: 1.5rem;
+  }
+}
